@@ -536,5 +536,61 @@
     </style>
 </head>
 ```
+- 4. 배경 이미지 아래쪽에 배치하기
+- 코드 6-22 background_positionBottom.html
+```html
+<head>
+    <title>CSS3 Property Property</title>
+    <style>
+        body {
+            background-color: #E7E8E8;
+            background-image: url('BackgroundFront.png'), url('BackgroundBack.png');
+            background-size: 100%;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-position: bottom;
+        }
+    </style>
+</head>
+```
+- 5. 배경 이미지 위치 조정하기
+- 코드 6-23 background_positionEach.html
+```html
+<head>
+    <title>CSS3 Property Property</title>
+    <style>
+        body {
+            font-family:
+            background-color: #E7E8E8;
+            background-image: url('BackgroundFront.png'), url('BackgroundBack.png');
+            background-size: 100%;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-position: 0px 50%;
+        }
+    </style>
+</head>
+```
 
-37pg 부터
+#### 배경 속성 정리
+- 이 절에서 다룬 배경 속성을 입력하는 방법
+```text
+(1) 여러 행으로 입력
+
+background-image: url('BackgroundBack.png');
+background-position: bottom;
+background-size: 100%;
+background-repeat: no-repeat;
+background-attachment: fixed;
+background-color: #E7E7E8;
+
+
+(2) 한 행에 입력
+
+background: url('BackgroundFront.png') bottom / 100% no-repeat fixed,
+url('BackgroundBack.png') bottom / 100% no-repeat fixed #E7E7E8;
+```
+  - (1)의 속성을 한 행에 입력하고자 할 경우, (2)와 같이 입력
+
+##### ✍️ 작성자: 박지안
+##### 🗓️ 작업일: 2026-12-09
