@@ -23,7 +23,7 @@
   - [설정]-[디자인]-[글꼴 맞춤 설정] 메뉴
  
 #### 예제 6-7 : 글자 크기와 글꼴 지정
-- 1. 글자 크기 조정하기
+1. 글자 크기 조정하기
 - 코드 6-24 font_size.html
   - HTML 페이지세어 p태그의 기본 크기 : 16px
   - 따라서, 32px로 지정한 글자와 2em을 적용한 글자의 크기가 같음
@@ -49,7 +49,7 @@
     </body>
 </html>
 ```
-- 2. 글꼴 1개 지정하기
+2. 글꼴 1개 지정하기
 - 코드 6-25 font_family.html
   - 일반적으로 한 단어로 된 글꼴 이름은 따옴표를 사용하지 않지만
   - 두 단어 이상으로 된 글꼴 이름은 따옴표 사용을 추
@@ -69,7 +69,7 @@
     </body>
 </html>
 ```
-- 3. 글꼴 여러 개 지정하기
+3. 글꼴 여러 개 지정하기
 - 코드 6-26 font_familyEach.html
   - 설정한 글꼴이 웹 페이지를 사용할 사용자 컴퓨터에는 없을 수도 있음
   - 이때를 대비해 [코드 6-26]과 같이 font-family 속성을 여러 개 입력
@@ -89,7 +89,7 @@
     </body>
 </html>
 ```
-- 4. 웹 브라우저 고유 글꼴 적용하기
+4. 웹 브라우저 고유 글꼴 적용하기
 - 코드 6-27 font_familyGenericFont.html
   - [코드 6-27]과 같이 사용자 컴퓨터에 절대 있을 것 같지 않은 글꼴을 입력해 봄
   - 코드를 실행하면 웹 브라우저는 우선 '없는 글꼴'이 있는지 확인
@@ -196,7 +196,7 @@ justify : 양쪽 정렬(왼쪽과 오른쪽 열에 맞추어 화면을 늘어뜨
 
 #### 예제 6-10 : 글자를 수직 중앙 정렬
 - 글자 높이 지정하는 line-height 속성을 사용하여 글자를 수직 중앙 정렬
-- 1. 간단한 버튼 만들기
+1. 간단한 버튼 만들기
 - 코드 6-31 font_lineHeightBefore.html
   - 글자가 수평으로는 중앙 정렬되지만 수직으로는 중앙 정렬되지 않음
 ```html
@@ -245,7 +245,7 @@ justify : 양쪽 정렬(왼쪽과 오른쪽 열에 맞추어 화면을 늘어뜨
     <a href="#">Click</a>    <!-- .button > a가 선택하는 요소 --> 
 </div>
 ```
-- 2. 글자를 수직 중앙 정렬하기
+2. 글자를 수직 중앙 정렬하기
 - 코드 6-32 font_lineHeightAfter.html
   - 글자를 감싸는 박스의 높이와 크기가 같은 70px로 line-height 속성을 지정하면 실행 결과처럼 글자가 수직으로 중앙 정렬
 ```html
@@ -339,7 +339,7 @@ left 속성 ←--→ 🟥 ←--→ right 속성
 ```
 
 #### 예제 6-12 : position 속성
-- 1. absolute 키워드 적용하기
+1. absolute 키워드 적용하기
 - 코드 6-34 position_absolute.html
   - div 태그의 position 속성에 absolute 키워들 적용해서 [코드 6-34]를 작성
     - 미세한 버전 차이에 따라 파란색 상자만 보이거나 상자 3개가 모두 보임
@@ -365,7 +365,7 @@ left 속성 ←--→ 🟥 ←--→ right 속성
     </body>
 </html>
 ```
-- 2. left 속성과 top 속성 적용하기
+2. left 속성과 top 속성 적용하기
 - 코드 6-35 position_absoluteLeftTop.html
   - absolute 상태에서 left, top 속성 사용
 ```html
@@ -399,7 +399,7 @@ left 속성 ←--→ 🟥 ←--→ right 속성
     </body>
 </html>
 ```
-- 3. z-index 속성 적용하기
+3. z-index 속성 적용하기
 - 숫자를 입력하면 숫자가 클수록 앞에 위치
 - 코드 6-36 position_zIndex.html
   - [코드 6-35]의 실행 결과에서 도형 순서를 변경하고 싶을 때는 z-index 속성 사용
@@ -486,7 +486,7 @@ left 속성 ←--→ 🟥 ←--→ right 속성
   - 1. h1 태그 2개가 붙어 있음(div 태그가 영역을 차지하지 않음)
   - 2. 색상이 적용된 상자가 자신의 부모를 기준으로 위치를 잡지 않음
 
-- 1번 문제를 해결할 때는 다음 공식을 사용
+1번 문제를 해결할 때는 다음 공식을 사용
 ```text
 "자손의 position 속성에 absolute 키워드를 적용하려면 부모에 height 속성을 입력합니다."
 ```
@@ -500,7 +500,7 @@ body > div {
     border: 3px solid black;
 }
 ```
-- 2번 문제를 해결할 때는 다음 공식을 사용
+2번 문제를 해결할 때는 다음 공식을 사용
 ```text
 "자손의 position 속성에 absolute 키워드를 적용하려면
  부모의 position 속성에 relative 키워드를 적용합니다"
@@ -529,7 +529,7 @@ body > div {
   | scroll | 영역을 벗어나는 부분을 스크롤로 만듦 |
 
 ### 예제 6-13 : overflow 속성
-- 1. hidden 키워드 적용하기
+1. hidden 키워드 적용하기
 - 부모 영역을 벗어난 부분을 잘라 모두 감춤
 - 코드 6-40 position_formulaOverflowHidden.html
 ```html
@@ -540,7 +540,7 @@ body > div {
     overflow: hidden;
 }
 ```
-- 2. scroll 키워드 적용하기
+2. scroll 키워드 적용하기
 - 부모 영역을 벗어난 부분은 스크롤을 내리면 볼 수 있음
 - 코드 6-41 position_formulaOverflowScroll.html
 ```html
@@ -551,7 +551,7 @@ body > div {
     overflow: scroll;
 }
 ```
-- 3. overflow-x와 overflow-y 속성 적용하기
+3. overflow-x와 overflow-y 속성 적용하기
 - 특정한 방향으로만 스크롤 생성할 때
 - 코드 6-42 position_formulaOverflowEach.html
 ```html
@@ -576,7 +576,7 @@ body > div {
   | right | 태그를 오른쪽에 붙임 |
 
 #### 예제 6-14 : float 기본 속성
-- 1. HTML 페이지 만들기
+1. HTML 페이지 만들기
 - 코드 6-43 float_basic.html
   - [코드 6-43]을 실행하면 이미지와 글이 분리된 결과 화면이 출력
   - img는 인라인 형식의 태그이고 p는 블록 형식의 태그이므로 이미지와 글자가 분리되어 나타나는 것
@@ -596,7 +596,7 @@ body > div {
     </body>
 </html>
 ```
-- 2. float 속성 적용하기
+2. float 속성 적용하기
 - 이미지와 글이 어우러진 형태로 출력
 - 코드 6-44 float_image.html
 ```html
@@ -608,7 +608,7 @@ body > div {
 ```
 
 #### 예제 6-15 : 수평 정렬
-- 1. float 속성을 적용할 대상 만들기
+1. float 속성을 적용할 대상 만들기
 - 코드 6-45 float_boxBasic.html
   - float 속성을 사용하면 태그를 수평으로 정렬 가능
   - div 태그에 각 태그를 구분할 수 있는 숫자를 입력
@@ -627,7 +627,7 @@ body > div {
     </body>
 </html>
 ```
-- 2. left 키워드 적용하기
+2. left 키워드 적용하기
 - 코드 6-46 float_boxleft.html
   - float 속성에 left 키워드를 적용
   - 첫 번째에 위치한 div 태그가 왼쪽에 붙음
@@ -660,7 +660,7 @@ __________________________________
 |                                |
 |________________________________|
 ```
-- 3. float 속성이 right 키워드일 때 확인하기
+3. float 속성이 right 키워드일 때 확인하기
 - 코드 6-47 float_boxRight.html
 ```html
 <!DOCTYPE html>
@@ -760,3 +760,109 @@ __________________________________
     </body>
 </html>
 ```
+3. 중첩 그림자 만들기
+- 코드 6-50 shadow_duplication.html
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CSS3 Property Basic</title>
+        <style>
+            .box {
+                border: 3px solid black;
+                box-shadow: 10px 10px 10px black, 10px 10px 20px orange, 10px 10px 30px red;
+                text-shadow: 10px 10px 10px black, 10px 10px 20px orange, 10px 10px 30px red;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="box">
+            <h1>Lorem ipsum dolor amet</h1>
+        </div>
+    </body>
+</html>
+```
+
+#### 예제 6-17 : CSS3 Generator를 사용해 그림자 생성
+- CSS3 Generator 웹 사이트 (https://css3generator.com/)에 접속
+- Text Shadow Generator 또는 Box Shadow 항목 선택한 후 원하는 스타일 지정
+
+#### 그레이디언트 속성
+- 두 가지 이상의 색상을 혼합하는 채색 기능
+  - 다음 검색창의 경우, 왼쪽 끝은 파란색, 오른쪽 끝은 노란색으로 점차 변화
+
+#### 예제 6-18 : 그레이디언트 속성
+1. 그레이디언트 생성기 사용하기
+   - http://http://www.colorzilla.com/gradient-editor/에 접속
+   - Ultimate CSS Gradient Generator 페이지 왼쪽에서 원하는 형태의 그레이디언트 생성
+   - 오른쪽에 생성된 CSS 코드 복사
+2. 복사한 CSS 코드를 사용해 HTML 페이지 만들기
+- 코드 6-51 gradient_basic.html
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CSS3 Style Property Basic</title>
+        <style>
+            div {
+                font-family: 'Times New Roman';
+                height: 60px;
+                line-height: 60px;
+                text-align: center;
+
+                /* 복사해서 붙여 넣으세요. */
+                /* Old browsers */
+                background: #f85032; 
+                /* FF3.6+ */ 
+                background: -moz-linear-gradient(top, #f85032 0%, #f16f5c 50%, 
+                #f6290c 51%, #f02f17 71%, #e73827 100%); 
+                /* Chrome10-25,Safari5.1-6 */ 
+                background: -webkit-linear-gradient(top, #f85032 0%, #f16f5c 50%, 
+                #f6290c 51%, #f02f17 71%, #e73827 100%); 
+                /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */ 
+                background: linear-gradient(to bottom, #f85032 0%, #f16f5c 50%, 
+                #f6290c 51%, #f02f17 71%, #e73827 100%); 
+                /* IE6-9 */ 
+                filter: progid:DXImageTransform.Microsoft.gradient
+                (startC olorstr='#f85032', endColorstr='#e73827', GradientType=0);
+            }
+        </style>
+    </head>
+    <body>
+        <div>
+            <h1>CSS3 그레이디언트</h1>
+        </div>
+    </body>
+</html>
+```
+
+#### 선형 그레이디언트 분석
+- linear-gradient() 함수
+  - 선형 그레이디언트가 진행될 각도와 색상 블록을 차례로 입력하여 생성
+    - * 색상과 위치 지정 : 색상 블록 왼쪽에 색상 단위를, 오른쪽에 퍼센트 단위를 입력
+    ```html
+    linear-gradient(45deg, #F85032 0%, #E73827 100%)
+    ```
+      - 45deg : 각도
+      - #F85032 : 색상, 0% : 위치
+      - #E73827 : 색상, 100% : 위치
+    - * 색상 블록의 퍼센트 단위가 의미하는 위치
+      - 100%로 갈수록 색이 진해짐
+- radial-gradient() 함수
+  - 원형 그레이디언트 생성
+ 
+#### 요약
+1. ( 박스 속성 )에는 margin, border, padding, width, height 속성이 포함됩니다.
+2. 테두리 굵기는 ( border-width )로 입력하고, 테두리 형태는 ( border-style )로 입력하며, 테두리 색상은 ( border-color )로 입력합니다.
+3. ( border-radius )를 사용하면 박스의 테두리를 둥글게 만들 수 있습니다.
+4. ( display )에 none 키워드를 적용하면 태그가 화면에서 보이지 않습니다.
+5. background-( image )속성은 배경 이미지를 넣을 때 사용합니다.
+6. background-( size )속성은 배경 이미지 크기를 지정합니다.
+7. background-( repeat )속성은 배경 이미지의 반복 형태를 지정합니다.
+8. background-( attachment )속성에 fixed를 지정하면 배경 이미지가 화면에 고정됩니다.
+9. font-( size )속성은 글자 크기를 지정하고, font-( family )속성은 글꼴을 지정합니다.
+10. ( serif ) 글꼴(명조체 계열)은 획 끝에 장식이 있고, ( sans-serif ) 글꼴(고딕체 계열)은 획 끝에 장식이 없습니다.
+11. font-( style ) 속성은 글자 스타일(기울기 등)을 지정하고, font-( weight ) 속성은 글자 굵기를 지정합니다.
+
+##### ✍️ 작성자: 박지안
+##### 🗓️ 작업일: 2026-12-09
