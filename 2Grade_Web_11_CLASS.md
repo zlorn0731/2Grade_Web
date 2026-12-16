@@ -405,4 +405,233 @@
 </body>
 ```
 
-pg23
+#### 예제 10-5 : 문서 객체 속성 조작
+1. img 태그 속성 조작하기
+- 코드 10-11 control_attribute.html
+```html
+<head>
+    <title>DDM Basic</title>
+    <script>
+        // 이벤트 연출
+        window.onload = function() {
+            // 변수 선언
+            let image = document.getElementById('image');
+
+            // 속성 변경
+            image.src = 'https://placehold.co/300x200';  // img태그의 속성 변경
+            image.width = 300;
+            image.height = 200;
+        };
+    </script>
+    <head>
+        <body>
+            <img id="image">
+        </body>
+    </head>
+</head>
+```
+2. body 태그 속성 조작하기
+- 코드 10-12 control_body.html
+```html
+<head>
+    <title>DDM Basic</title>
+    <script>
+        // 이벤트 연결
+        window.onload = function() {
+            // 속성 지정
+            document.body.setAttribute('data-custom', 'value');
+
+            // 속성 추출
+            let dataCustom = document.body.getAttribute('data-custom');
+            alert(dataCustom);
+        };
+    </script>
+    <head>
+        <body>
+            
+        </body>
+    </head>
+</head>
+```
+
+#### 예제 10-6 : 문서 객체를 사용한 시간 표시
+- 코드 10-13 dom_clock.html
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Clock</title>
+        <script>
+            // 이벤트 연결
+            window.onload = function() {
+                // 문서 객체 선택
+                let clock = document.getElementById('clock');
+
+                // 1초마다 함수 실행
+                setInterval(function () {
+                    let now = new Data();
+                    clock.innerHTML = now.toString();
+                }, 1000);
+            };
+        </script>
+    </head>
+    <body>
+        <h1 id="clock"></h1>
+    </body>
+</html>
+```
+
+### 이벤트
+
+#### 이벤트 연결
+- 이벤트
+  - 키보드를 누르거나 마우스를 클릭하는 것처럼 어떤 현상이 프로그램에 영향을 미치는 것을 의미
+- 기본적으로 지원하는 이벤트
+  - 마우스 이벤트
+  - 키보드 이벤트
+  - HTML 프레임 이벤트
+  - HTML 입력 양식 이벤트
+  - 사용자 인터페이스 이벤트
+  - 구조 변화 이벤트
+  - 터치 이벤트
+- 용어 정의
+  ```text
+  window.onload = function () { };
+  ```
+  - onload : 이벤트 속성(event property)
+  - on을 제외한 load : 이벤트 이름(event name)또는 이벤트 타입(event type)
+  - 이벤트 속성에 넣는 함수 : 이벤트 리스너(event listener)또는 이벤트 핸들러(event handler)
+- 이벤트 모델(event model)
+  - 문서 객체에 이벤트를 연결하는 방식
+  - DOM(Document Object Model) 레벨에 따라 구분
+  - 
+  | 구분 | 종류 |
+  |---|---|
+  | DOM 레벨 0 | 인라인 이벤트 모델, 고전 이벤트 모델 |
+  | DOM 레벨 2 | 마이크로소프트 인터넷 익스플로러 이벤트 모델, 표준 이벤트 모델 |
+  - (1) DOM 레벨 0
+    - 연결방식이 쉬워 널리 사용하나 이벤트를 중복 연결할 수 없음
+  - (2) DOM 레벨 2
+    - 이벤트를 중복 연결할 수 있으나 웹 브라우저 종류에 따라 연결 방식이 다름
+- 인라인 이벤트 모델
+  - HTML 태그 내부에 자바스크립트 코드를 넣어 이벤트를 연결하는 방식
+- 고전 이벤트 모델
+  - 과거에 표준으로 정의되어 많이 사용하던 이벤트 모델
+
+#### 예제 10-7 : 이벤트 연결
+1. 인라인 이벤트 모델 사용하기
+- 코드 10-14 event_inline.html
+```html
+<head>
+    <title>Event Basic</title>
+</head>
+<body>
+    <button onclick = "alert('click')">버튼</button>
+</body>
+```
+  - onclick = "alert('click')" : onclick 속성을 사용해 button 태그에 해당하는 <버튼>을 누를 때 경고창을 출력
+2. script 태그에 인라인 이벤트 모델 사용하기
+- 코드 10-15 event_inlineWithScript.html
+```html
+<head>
+    <title>Inline Event</title>
+    <script>
+        function buttonClick() {  // 함수 선언
+            alert('click');
+        }
+    </script>
+</head>
+<body>
+    <button onclick = "buttonClick()">버튼</button>  // 함수 실행
+</body>
+```
+
+#### 예제 10-8 : 고전 이벤트 연결
+- 문서 객체의 이벤트 속성에 함수를 지정해 고전 이벤트 모델로 변경
+- 코드 10-16 event_tradition.html
+```html
+<head>
+    <title>Traditional Event</title>
+    <script>
+        // 이벤트 연결
+        window.onload = function() {
+            // 문서 객체 선택
+            let button = document.getElementById('button');
+
+            // 이벤트 연결
+            button.onclick = function() {  // 이벤트 리스너
+                alert('click');
+            };
+        };
+    </script>
+</head>
+<body>
+    <button id="button">버튼</button>
+</body>
+```
+
+#### 이벤트 사용
+- 이벤트 정보
+  - 이벤트 발생 시, 웹 브라우저는 이벤트 정보가 담긴 이벤트 객체를 만들어 이벤트 리스너에게 전달
+  - 이벤트 객체를 통해 이벤트 관련 정보를 알 수 있음
+
+#### 예제 10-9 : 이벤트 정보
+- 코드 10-18 event_object.html
+```html
+<head>
+    <title>Event Object</title>
+    <script>
+        window.onload = function (event) {  // event : 이벤트 객체
+            alert(event);
+        };
+    </script>
+</head>
+<body>
+    
+</body>
+```
+
+#### 이벤트 사용
+- 기본 이벤트(default event)
+  - 특정 태그가 가진 기본적인 이벤트
+    ```text
+    [예시]
+    
+    a태그 클릭 시 href 속성 위치로 이동
+    form태그 제출 버튼 클릭 시 입력양식 제출
+    ```
+  - 경우에 따라 기본 이벤트를 막아야 함
+  ```text
+  [예시]
+
+  회원가입 페이지에서 <로그인> 버튼을 클릭 시,
+  입력정보가 정확하게 입력됐는지 확인 후 이동해야 함
+  즉, 이름이나 정보의 미입력 상태에서는 다음페이지로의 이동 방지 필요
+  ```
+
+#### 예제 10-10 : 기본 이벤트 제거
+- 코드 10-19 event_default.html
+```html
+<head>
+    <title>Traditional Event - Default Event</title>
+    <script>
+        // 이벤트 연결
+        window.onload = function() {
+            // 문서 객체 선택
+            let button = document.getElementById('button');
+
+            // 이벤트 연결
+            button.onclick = function() {
+                // 기본 이벤트 제거
+                return false;
+            };
+        };
+    </script>
+</head>
+<body>
+    <a id="button" href="http://hanbit.co.kr">버튼</a>
+</body>
+```
+
+##### ✍️ 작성자: 박지안
+##### 🗓️ 작업일: 2026-12-16
